@@ -1,0 +1,13 @@
+0,DemoAdmin1,Demo Address,DEMO000,Admin,2500,Administrator,Maintain Database
+1,DemoLibrarian1,Demo Address,DEMO001,Librarian,2500,101
+2,DemoBorrower1,Demo Address,DEMO002,Borrower,
+3,DemoLibrarian2,Demo Address,DEMO003,Librarian,2500,102
+4,DemoBorrower2,Demo Address,DEMO004,Borrower,
+5,DemoLibrarian3,Demo Address,DEMO005,Librarian,2500,103
+6,DemoBorrower3,Demo Address,DEMO006,Borrower,
+7,DemoBorrower4,Demo Address,DEMO007,Borrower,
+8,DemoBorrower5,Demo Address,DEMO008,Borrower,
+9,DemoClerk1,Demo Address,DEMO009,Clerk,2500,201,Evening
+10,DemoClerk2,Demo Address,DEMO010,Clerk,2500,128,Afternoon
+11,DemoLibrarian4,Demo Address,DEMO011,Librarian,2500,28
+12,DemoLibrarian5,Demo Address,DEMO012,Librarian,2500,110
